@@ -107,3 +107,4 @@ notebook:
 - Compare backbones (DenseNet121, EfficientNet).
 - Use rescale-only (no augmentation) for validation to get cleaner metrics.
 - K-fold cross-validation for a more reliable performance estimate.
+# kaggle-biomass-prediction
