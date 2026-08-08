@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+
+# R
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Trained models (large binaries — don't commit)
+*.keras
+*.h5
+*.pt
+*.pth
+
+# Generated outputs
+submission*.csv
+training_history.png
+
+# Dataset (download from Kaggle — not committed to the repo)
+train/
+test/
+*.csv
+
+# Quarto (older version of this work — excluded from the repo)
+*.qmd
+
+# Editor / IDE
+.vscode/
+.idea/
